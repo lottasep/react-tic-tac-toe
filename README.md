@@ -1,15 +1,15 @@
 # React Tic Tac Toe (Vite)
 
-This project is based on the official React tutorial:
+This project is done following the official React tutorial:
 https://react.dev/learn/tutorial-tic-tac-toe
 
-Instead of using the original tutorial setup, I rebuilt the project using **Vite + React**, and adapted the code to work in a modern development environment.
+Instead of using the original tutorial setup, I built the game using **Vite + React**.
 
 ---
 
 ## 🚀 What this project is
 
-A simple Tic Tac Toe game built with React, where the focus is on learning core React concepts rather than game complexity.
+A simple Tic Tac Toe game built with React, where the focus is on learning core React concepts.
 
 ---
 
@@ -34,7 +34,6 @@ The original tutorial uses a different setup. In this version:
 
 * Migrated to **Vite** instead of the older React tooling
 * Adjusted file structure to match Vite conventions
-* Kept the original tutorial logic intact while switching to the Vite setup
 
 ---
 
@@ -45,7 +44,7 @@ npm install
 npm run dev
 ```
 
-Then open:
+Then open the address shown, such as:
 
 ```
 http://localhost:5173/
@@ -58,9 +57,5 @@ http://localhost:5173/
 Built while following the official React tutorial:
 https://react.dev/learn/tutorial-tic-tac-toe
 
----
 
-## ✨ Notes
-
-This project was created as a learning exercise to understand React fundamentals and how to work with Vite.
 
